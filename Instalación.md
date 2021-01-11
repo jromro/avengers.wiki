@@ -1,6 +1,6 @@
 ### Pasos
 
-1. xxx
-2. xxx
+1. Paso 1
+2. Paso 2
 
-Luego `npm installa`
+Luego `npm install`
